@@ -1,0 +1,176 @@
+{
+  "generated": "2026-11-01",
+  "catalog": "https://library.kiwix.org",
+  "sources": [
+    {
+      "name": "zimgit-water_en",
+      "topic": "water",
+      "about": "Water collection and purification",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim.meta4",
+      "sizeMb": 20,
+      "page": "https://browse.library.kiwix.org/content/zimgit-water_en_2024-08",
+      "license": "check the source"
+    },
+    {
+      "name": "zimgit-food-preparation_en",
+      "topic": "food",
+      "about": "Food preparation and storage for preppers",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/other/zimgit-food-preparation_en_2025-04.zim.meta4",
+      "sizeMb": 93,
+      "page": "https://browse.library.kiwix.org/content/zimgit-food-preparation_en_2025-04",
+      "license": "check the source"
+    },
+    {
+      "name": "zimgit-medicine_en",
+      "topic": "medicine",
+      "about": "Field and emergency medicine books",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/other/zimgit-medicine_en_2024-08.zim.meta4",
+      "sizeMb": 67,
+      "page": "https://browse.library.kiwix.org/content/zimgit-medicine_en_2024-08",
+      "license": "check the source"
+    },
+    {
+      "name": "irp.fas.org_en_military-medicine",
+      "topic": "medicine",
+      "about": "Military medicine manuals",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/zimit/irp.fas.org_en_military-medicine_2026-10.zim.meta4",
+      "sizeMb": 62,
+      "page": "https://browse.library.kiwix.org/content/irp.fas.org_en_military-medicine_2026-10",
+      "license": "check the source"
+    },
+    {
+      "name": "nhs.uk_en_medicines",
+      "topic": "medicine",
+      "about": "NHS medicines A to Z",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/zimit/nhs.uk_en_medicines_2026-09b.zim.meta4",
+      "sizeMb": 15,
+      "page": "https://browse.library.kiwix.org/content/nhs.uk_en_medicines_2026-09b",
+      "license": "check the source"
+    },
+    {
+      "name": "wikiciv_en_all",
+      "topic": "mechanics",
+      "about": "Building civilization from scratch",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/other/wikiciv_en_all_maxi_2025-11.zim.meta4",
+      "sizeMb": 4,
+      "page": "https://browse.library.kiwix.org/content/wikiciv_en_all_maxi_2025-11",
+      "license": "check the source"
+    },
+    {
+      "name": "appropedia_en_all",
+      "topic": "energy",
+      "about": "Appropriate technology: DIY solar, wind, water, building",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim.meta4",
+      "sizeMb": 555,
+      "page": "https://browse.library.kiwix.org/content/appropedia_en_all_maxi_2026-02",
+      "license": "check the source"
+    },
+    {
+      "name": "energypedia_en_all",
+      "topic": "energy",
+      "about": "Renewable energy: solar, wind, generators, mini-grids",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/other/energypedia_en_all_maxi_2026-06.zim.meta4",
+      "sizeMb": 763,
+      "page": "https://browse.library.kiwix.org/content/energypedia_en_all_maxi_2026-06",
+      "license": "check the source"
+    },
+    {
+      "name": "zimgit-post-disaster_en",
+      "topic": "survival",
+      "about": "Post-disaster resource library",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/other/zimgit-post-disaster_en_2024-05.zim.meta4",
+      "sizeMb": 615,
+      "page": "https://browse.library.kiwix.org/content/zimgit-post-disaster_en_2024-05",
+      "license": "check the source"
+    },
+    {
+      "name": "zimgit-knots_en",
+      "topic": "mechanics",
+      "about": "Knots, rope, ladders, sutures",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/other/zimgit-knots_en_2024-08.zim.meta4",
+      "sizeMb": 27,
+      "page": "https://browse.library.kiwix.org/content/zimgit-knots_en_2024-08",
+      "license": "check the source"
+    },
+    {
+      "name": "ham.stackexchange.com_en_all",
+      "topic": "communications",
+      "about": "Amateur radio Q&A",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/stack_exchange/ham.stackexchange.com_en_all_2026-10.zim.meta4",
+      "sizeMb": 74,
+      "page": "https://browse.library.kiwix.org/content/ham.stackexchange.com_en_all_2026-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "engineering.stackexchange.com_en_all",
+      "topic": "mechanics",
+      "about": "Engineering Q&A",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/stack_exchange/engineering.stackexchange.com_en_all_2026-10.zim.meta4",
+      "sizeMb": 247,
+      "page": "https://browse.library.kiwix.org/content/engineering.stackexchange.com_en_all_2026-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "mechanics.stackexchange.com_en_all",
+      "topic": "mechanics",
+      "about": "Motor vehicle mechanics Q&A",
+      "pack": 1,
+      "meta4": "https://lb.download.kiwix.org/zim/stack_exchange/mechanics.stackexchange.com_en_all_2026-10.zim.meta4",
+      "sizeMb": 326,
+      "page": "https://browse.library.kiwix.org/content/mechanics.stackexchange.com_en_all_2026-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "electronics.stackexchange.com_en_all",
+      "topic": "electrical",
+      "about": "Electronics and electrical engineering Q&A (4 GB, phase 2)",
+      "pack": 0,
+      "meta4": "https://lb.download.kiwix.org/zim/stack_exchange/electronics.stackexchange.com_en_all_2026-10.zim.meta4",
+      "sizeMb": 4064,
+      "page": "https://browse.library.kiwix.org/content/electronics.stackexchange.com_en_all_2026-10",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "name": "ifixit_en_all",
+      "topic": "mechanics",
+      "about": "iFixit repair guides (3.4 GB, phase 2)",
+      "pack": 0,
+      "meta4": "https://lb.download.kiwix.org/zim/ifixit/ifixit_en_all_2025-12.zim.meta4",
+      "sizeMb": 3405,
+      "page": "https://browse.library.kiwix.org/content/ifixit_en_all_2025-12",
+      "license": "check the source"
+    },
+    {
+      "name": "survivorlibrary.com_en_all",
+      "topic": "library",
+      "about": "Survivor Library: old books and manuals on crafts, tools and technology without electricity",
+      "pack": 2,
+      "meta4": "https://lb.download.kiwix.org/zim/zimit/survivorlibrary.com_en_all_2026-09.zim.meta4",
+      "sizeMb": 210140,
+      "page": "https://browse.library.kiwix.org/content/survivorlibrary.com_en_all_2026-09",
+      "license": "check the source"
+    },
+    {
+      "name": "wikipedia_en_all",
+      "topic": "encyclopedia",
+      "about": "English Wikipedia with pictures (maxi, 118.7 GiB)",
+      "pack": 2,
+      "meta4": "https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en_all_maxi_2026-08.zim.meta4",
+      "sizeMb": 121549,
+      "page": "https://browse.library.kiwix.org/content/wikipedia_en_all_nopic_2026-06",
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

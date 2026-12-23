@@ -1,0 +1,24 @@
+{
+  "name": "survival-local-ai",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Offline survival reference: a local model (llama-server or Strata with the OpenAI protocol, or Ollama) answers from Kiwix archives on this computer and cites its sources.",
+  "main": "src/main/main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Minison434/survival-local-ai.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "eval": "node tools/eval.js",
+    "index": "node tools/build-index.js"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "pdfjs-dist": "6.4.299"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+kb/zim/
+kb/index/
+kb/*.log
+kb/*.err
+data/
+*.zim
