@@ -3,7 +3,7 @@
 ![Cover](assets/cover.png)
 
 An offline survival reference for one computer. A local model answers your questions from Kiwix archives (ZIM files)
-stored on the same machine and shows the source of each statement. No internet, no accounts, no cloud.
+stored on the same machine and shows the sources it used. No internet, no accounts, no cloud.
 
 Русская версия: [README.ru.md](README.ru.md).
 
@@ -110,18 +110,6 @@ models; this repository publishes no result.
 
 Tests: `npm test`.
 
-## Rollback
-
-Keep a copy of the 0.1 folder before you update. To go back, put that folder in place. The index in `kb/index` is the same
-format in 0.1 and 0.2. The settings file `data/settings.json` is written by 0.2; copy it before you go back, if you want to keep it.
-
-## Update from 0.1
-
-- The index format and the `bge-m3` model are not changed, so a 0.1 index in `kb/index` should keep working.
-  This is not tested on a real 0.1 index (see below).
-- A model name saved in the settings from 0.1 (for example `gemma4:12b`) is sent to the server as it is.
-  With llama-server or Strata, clear the Answer model field, so the first model the server lists is used.
-
 ## Common problems
 
 - **"No model server is running"**: start llama-server, Strata or Ollama, then check Server URL and the port.
@@ -154,7 +142,7 @@ Not verified:
 - Photos: the test server had no vision model.
 - llama-server and Ollama with a real model in this version.
 - The full English Wikipedia (title search was checked on small archives only).
-- Embeddings from bge-m3 through llama-server against an index built by Ollama, and an index made by version 0.1.
+- Embeddings from bge-m3 through llama-server against an index built by Ollama.
 - There is no build and no installer.
 
 ## License
